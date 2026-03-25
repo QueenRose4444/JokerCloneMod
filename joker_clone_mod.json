@@ -1,0 +1,10 @@
+{
+    "id": "joker_clone_mod",
+    "name": "Joker Clone Mod",
+    "author": ["Rose"],
+    "description": "Buying a Joker destroys all others and fills your slots with Eternal copies! Toggleable in the Mod Config.",
+    "prefix": "jcmod",
+    "main_file": "joker_clone_mod.lua",
+    "version": "1.0.0",
+    "badge_colour": "FF69B4"
+}
